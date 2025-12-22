@@ -8,7 +8,7 @@ greetButton.addEventListener("click",function(){
     let userName= nameInput.value;
 
 if(userName.trim() ===''){
-    header.textContent="Hello!";
+    header.textContent="Hello";
 }
     else{
         header.textContent="Hello,"+userName;
@@ -25,4 +25,5 @@ boxes.forEach(box=>{
        const boxcolor=box.id.toLocaleLowerCase();
        this.style.backgroundColor=boxcolor;
     });
+
 });
